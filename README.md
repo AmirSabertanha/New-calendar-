@@ -19,7 +19,7 @@
 
 ## انتشار در GitHub Pages
 
-Workflow موجود با هر push به شاخه `main` برنامه را منتشر می‌کند. در تنظیمات مخزن، به **Settings → Pages → Build and deployment** بروید و **Source** را روی **GitHub Actions** بگذارید. پس از اجرای موفق workflow، برنامه از نشانی زیر در دسترس است:
+Workflow موجود با هر push به شاخه `main` تلاش می‌کند GitHub Pages را فعال و برنامه را منتشر کند. اگر اجرای اول به‌دلیل تنظیم Pages شکست خورد، در **Settings → Pages → Build and deployment**، مقدار **Source** را روی **GitHub Actions** بگذارید و workflow را دوباره اجرا کنید. پس از اجرای موفق، برنامه از نشانی زیر در دسترس است:
 
 `https://amirsabertanha.github.io/New-calendar-/`
 
